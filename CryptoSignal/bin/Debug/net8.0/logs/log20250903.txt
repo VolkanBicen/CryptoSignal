@@ -1,0 +1,36 @@
+2025-09-03 20:02:19.401 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-03 20:02:19.427 +03:00 [INF] Hosting environment: Production
+2025-09-03 20:02:19.428 +03:00 [INF] Content root path: C:\Projeler\CryptoSignal\CryptoSignal\CryptoSignal\bin\Debug\net8.0
+2025-09-03 20:05:49.861 +03:00 [INF] Sinyal üretildi: BTCUSDT BUY
+2025-09-03 20:25:41.005 +03:00 [INF] Uygulama başladı
+2025-09-03 20:25:52.378 +03:00 [INF] Uygulama başladı
+2025-09-03 20:31:21.868 +03:00 [INF] Uygulama başladı
+2025-09-03 20:31:21.895 +03:00 [INF] Sinyal üretildi: BTCUSDT BUY
+2025-09-03 20:31:59.924 +03:00 [INF] Uygulama başladı
+2025-09-03 20:31:59.952 +03:00 [INF] Sinyal üretildi: BTCUSDT BUY
+2025-09-03 20:32:12.537 +03:00 [INF] Uygulama başladı
+2025-09-03 21:47:27.206 +03:00 [INF] Uygulama başladı
+2025-09-03 21:48:07.024 +03:00 [INF] Uygulama başladı
+2025-09-03 21:48:25.654 +03:00 [INF] Uygulama başladı
+2025-09-03 21:50:08.081 +03:00 [INF] Uygulama başladı
+2025-09-03 21:50:46.779 +03:00 [INF] Uygulama başladı
+2025-09-03 21:52:14.851 +03:00 [INF] Uygulama başladı
+2025-09-03 21:52:39.774 +03:00 [INF] Uygulama başladı
+2025-09-03 21:53:24.233 +03:00 [INF] Uygulama başladı
+2025-09-03 21:54:40.401 +03:00 [INF] Uygulama başladı
+2025-09-03 21:55:13.607 +03:00 [INF] Uygulama başladı
+2025-09-03 21:55:27.302 +03:00 [INF] Uygulama başladı
+2025-09-03 22:10:33.192 +03:00 [INF] Uygulama başladı
+2025-09-03 22:11:25.964 +03:00 [INF] Uygulama başladı
+2025-09-03 22:11:33.390 +03:00 [INF] Uygulama başladı
+2025-09-03 22:13:17.712 +03:00 [INF] Uygulama başladı
+2025-09-03 22:36:57.727 +03:00 [INF] Uygulama başladı
+2025-09-03 22:50:43.869 +03:00 [INF] Uygulama başladı
+2025-09-03 22:50:43.952 +03:00 [ERR] Error reading data from file: doge_sample.csv
+2025-09-03 22:51:44.124 +03:00 [INF] Uygulama başladı
+2025-09-03 22:51:44.207 +03:00 [ERR] Error reading data from file: doge_sample.csv - FastDynamicObject does not contain a definition for 'Volume Doge'.
+2025-09-03 22:52:03.275 +03:00 [INF] Uygulama başladı
+2025-09-03 22:52:03.356 +03:00 [ERR] Error reading data from file: doge_sample.csv - FastDynamicObject does not contain a definition for 'Volume Doge'.
+2025-09-03 22:52:13.994 +03:00 [INF] Uygulama başladı
+2025-09-03 22:52:14.075 +03:00 [ERR] Error reading data from file: doge_sample.csv - FastDynamicObject does not contain a definition for 'Volume Doge'.
+2025-09-03 22:52:37.264 +03:00 [INF] Uygulama başladı
