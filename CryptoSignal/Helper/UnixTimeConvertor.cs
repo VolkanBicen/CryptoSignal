@@ -12,8 +12,8 @@ namespace CryptoSignal.Helper
         {
             // saniye mi milisaniye mi ayır
             return unixTime > 9999999999 // 10 basamaktan büyükse milisaniye
-                ? DateTimeOffset.FromUnixTimeMilliseconds(unixTime).UtcDateTime
-                : DateTimeOffset.FromUnixTimeSeconds(unixTime).UtcDateTime;
+                ? DateTimeOffset.FromUnixTimeMilliseconds(unixTime).LocalDateTime
+                : DateTimeOffset.FromUnixTimeSeconds(unixTime).LocalDateTime;
         }
     }
 }

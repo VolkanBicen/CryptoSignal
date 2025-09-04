@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Projeler\\CryptoSignal\\CryptoSignal\\CryptoSignal\\CryptoSignal.csproj": {}
+    "C:\\Project\\CryptoSignal\\CryptoSignal\\CryptoSignal.csproj": {}
   },
   "projects": {
-    "C:\\Projeler\\CryptoSignal\\CryptoSignal\\CryptoSignal\\CryptoSignal.csproj": {
+    "C:\\Project\\CryptoSignal\\CryptoSignal\\CryptoSignal.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Projeler\\CryptoSignal\\CryptoSignal\\CryptoSignal\\CryptoSignal.csproj",
+        "projectUniqueName": "C:\\Project\\CryptoSignal\\CryptoSignal\\CryptoSignal.csproj",
         "projectName": "CryptoSignal",
-        "projectPath": "C:\\Projeler\\CryptoSignal\\CryptoSignal\\CryptoSignal\\CryptoSignal.csproj",
-        "packagesPath": "C:\\Users\\Volkan\\.nuget\\packages\\",
-        "outputPath": "C:\\Projeler\\CryptoSignal\\CryptoSignal\\CryptoSignal\\obj\\",
+        "projectPath": "C:\\Project\\CryptoSignal\\CryptoSignal\\CryptoSignal.csproj",
+        "packagesPath": "C:\\Users\\pc\\.nuget\\packages\\",
+        "outputPath": "C:\\Project\\CryptoSignal\\CryptoSignal\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Volkan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\pc\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -44,7 +44,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.200"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -55,6 +55,10 @@
               "version": "[33.1.0, )"
             },
             "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.Extensions.Http": {
               "target": "Package",
               "version": "[9.0.8, )"
             },
@@ -103,7 +107,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

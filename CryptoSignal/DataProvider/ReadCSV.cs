@@ -4,7 +4,7 @@ using Microsoft.Extensions.Logging;
 using Skender.Stock.Indicators;
 using System.Globalization;
 
-namespace CryptoSignal.Services
+namespace CryptoSignal.DataProvider
 {
     public class ReadCSV
     {
