@@ -16,7 +16,14 @@ namespace CryptoSignal.DataProvider
         {
             try
             {
-                var url = $"https://api.binance.com/api/v3/klines?symbol={request.Symbol}&interval={request.Interval}&limit={request.Limit}&startTime={request.StartTime}&endTime={request.EndTime}";
+                string url = $"https://api.binance.com/api/v3/klines?symbol={request.Symbol}&interval={request.Interval}&limit={request.Limit}";
+                
+                if (request.StartTime != null && request.EndTime != null)
+                {
+                    url += $"&startTime={request.StartTime}&endTime={request.EndTime}";
+                }
+              
+
                 var response = await _client.GetStringAsync(url);
 
                 // JSON verisini deserialize et

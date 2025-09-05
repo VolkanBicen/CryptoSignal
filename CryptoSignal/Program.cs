@@ -1,43 +1,49 @@
 ﻿using CryptoSignal.DataProvider;
+using CryptoSignal.Engine;
 using CryptoSignal.Helper;
 using CryptoSignal.Interface;
+using CryptoSignal.Model;
+using CryptoSignal.Strategies;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
-using Microsoft.Extensions.Http;
 using Microsoft.Extensions.Logging;
 using Serilog;
+using Skender.Stock.Indicators;
 
 using var host = Host.CreateDefaultBuilder(args)
-    .UseSerilog((contex,services, configuration) => configuration
+    .UseSerilog((contex, services, configuration) => configuration
         .WriteTo.Console()
         .WriteTo.File("logs/log.txt", rollingInterval: RollingInterval.Day))
     .ConfigureServices(services =>
     {
         services.AddHttpClient<IMarketDataProvider, BinanceProvider>();
+        services.AddSingleton<ISignal, Signal>();
+        services.AddSingleton<IStrategy, Strategy>();
     })
     .Build();
 
 // DI ile örnekler al ve çalıştır   
 var logger = host.Services.GetRequiredService<ILogger<Program>>();
-var market = host.Services.GetRequiredService<IMarketDataProvider>();
+var dataProvider = host.Services.GetRequiredService<IMarketDataProvider>();
+var signal = host.Services.GetRequiredService<ISignal>();
 
 logger.LogInformation("Uygulama başladı");
 
 try
 {
-    var data = await market.GetKlinesAsync(new CryptoSignal.Model.KlineRequest
+    decimal cash = 100m;
+    decimal coin = 0m;
+    var request = new KlineRequest
     {
         Symbol = "BTCUSDT",
-        Interval = "1h",
-        Limit = 100,
-        StartTime = TimeHelper.BinanceTimestamps("24-05-2025"),
-        EndTime = TimeHelper.BinanceTimestamps("25-05-2025")
-    });
+        Interval = "15d",
+        Limit = 1000,
+    };
+    // Binance veri çek 
+    List<Quote> quotes = await dataProvider.GetKlinesAsync(request);
 
-    foreach (var item in data)
-    {
-        Console.WriteLine($"{item.Date} O:{item.Open} H:{item.High} L:{item.Low} C:{item.Close} V:{item.Volume}");
-    }
+    await signal.SignalAsync(cash, coin, quotes);
+
 }
 catch (Exception ex)
 {
