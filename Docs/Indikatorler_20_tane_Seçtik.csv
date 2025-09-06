@@ -1,0 +1,23 @@
+İndikatör,Kategori,Vade,Risk
+SMA (200),Trend,Uzun,"Az, Orta"
+EMA (50/200),Trend,Orta,Orta
+MACD,Trend,Orta,Orta
+SuperTrend,Trend,Kısa,Riskli
+Ichimoku Cloud,Trend,Uzun/Orta,"Az, Orta"
+RSI (14),Momentum,Orta,"Az, Orta"
+Stoch RSI,Momentum,Kısa,Riskli
+Stochastic Oscillator,Momentum,Orta/Kısa,Orta
+CCI,Momentum,Orta,"Orta, Riskli"
+AO (Awesome Osc.),Momentum,Kısa,Riskli
+OBV,Hacim,Uzun/Orta,"Az, Orta"
+CMF,Hacim,Orta,Orta
+MFI,Hacim,Orta,Orta
+VWAP,Hacim,Kısa,"Az, Orta, Riskli"
+Pivot Points,Destek/Direnç,Uzun/Orta,"Az, Orta"
+Bollinger Bands,Destek/Direnç,Orta,Orta
+Donchian Channels,Destek/Direnç,Kısa/Orta,Riskli
+Price Channels,Destek/Direnç,Kısa,Riskli
+ATR,Volatilite/Risk,Tüm,Tüm
+Chandelier Exit,Volatilite/Risk,Uzun/Orta,"Az, Orta"
+Volatility Stop,Volatilite/Risk,Orta/Kısa,Orta
+SuperTrend (risk kısmı),Volatilite/Risk,Kısa,Riskli

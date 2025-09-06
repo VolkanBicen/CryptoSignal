@@ -1,22 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Project\\CryptoSignal\\",
+  "WorkspaceRootPath": "C:\\Projeler\\CryptoSignal\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|c:\\project\\cryptosignal\\cryptosignal\\strategies\\strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|solutionrelative:cryptosignal\\strategies\\strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|c:\\projeler\\cryptosignal\\cryptosignal\\dataprovider\\binanceprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|solutionrelative:cryptosignal\\dataprovider\\binanceprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|c:\\project\\cryptosignal\\cryptosignal\\engine\\signal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|solutionrelative:cryptosignal\\engine\\signal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|c:\\project\\cryptosignal\\cryptosignal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|c:\\projeler\\cryptosignal\\cryptosignal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|solutionrelative:cryptosignal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|c:\\project\\cryptosignal\\cryptosignal\\interface\\istrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7592DCC3-31E7-4CFA-A882-345445438B52}|CryptoSignal\\CryptoSignal.csproj|solutionrelative:cryptosignal\\interface\\istrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,58 +18,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Project\\CryptoSignal\\CryptoSignal\\Program.cs",
-              "RelativeDocumentMoniker": "CryptoSignal\\Program.cs",
-              "ToolTip": "C:\\Project\\CryptoSignal\\CryptoSignal\\Program.cs",
-              "RelativeToolTip": "CryptoSignal\\Program.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAwwC4AAAABAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "BinanceProvider.cs",
+              "DocumentMoniker": "C:\\Projeler\\CryptoSignal\\CryptoSignal\\DataProvider\\BinanceProvider.cs",
+              "RelativeDocumentMoniker": "CryptoSignal\\DataProvider\\BinanceProvider.cs",
+              "ToolTip": "C:\\Projeler\\CryptoSignal\\CryptoSignal\\DataProvider\\BinanceProvider.cs",
+              "RelativeToolTip": "CryptoSignal\\DataProvider\\BinanceProvider.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwEMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T10:56:21.14Z",
+              "WhenOpened": "2025-09-05T21:54:13.684Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Signal.cs",
-              "DocumentMoniker": "C:\\Project\\CryptoSignal\\CryptoSignal\\Engine\\Signal.cs",
-              "RelativeDocumentMoniker": "CryptoSignal\\Engine\\Signal.cs",
-              "ToolTip": "C:\\Project\\CryptoSignal\\CryptoSignal\\Engine\\Signal.cs",
-              "RelativeToolTip": "CryptoSignal\\Engine\\Signal.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projeler\\CryptoSignal\\CryptoSignal\\Program.cs",
+              "RelativeDocumentMoniker": "CryptoSignal\\Program.cs",
+              "ToolTip": "C:\\Projeler\\CryptoSignal\\CryptoSignal\\Program.cs",
+              "RelativeToolTip": "CryptoSignal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T10:54:45.622Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Strategy.cs",
-              "DocumentMoniker": "C:\\Project\\CryptoSignal\\CryptoSignal\\Strategies\\Strategy.cs",
-              "RelativeDocumentMoniker": "CryptoSignal\\Strategies\\Strategy.cs",
-              "ToolTip": "C:\\Project\\CryptoSignal\\CryptoSignal\\Strategies\\Strategy.cs",
-              "RelativeToolTip": "CryptoSignal\\Strategies\\Strategy.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA8AAABPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T10:50:45.841Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IStrategy.cs",
-              "DocumentMoniker": "C:\\Project\\CryptoSignal\\CryptoSignal\\Interface\\IStrategy.cs",
-              "RelativeDocumentMoniker": "CryptoSignal\\Interface\\IStrategy.cs",
-              "ToolTip": "C:\\Project\\CryptoSignal\\CryptoSignal\\Interface\\IStrategy.cs",
-              "RelativeToolTip": "CryptoSignal\\Interface\\IStrategy.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T10:50:40.955Z",
+              "WhenOpened": "2025-09-05T10:56:21.14Z",
               "EditorCaption": ""
             }
           ]

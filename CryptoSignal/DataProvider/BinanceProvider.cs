@@ -42,18 +42,18 @@ namespace CryptoSignal.DataProvider
                         Date = UnixTimeConvertor.FromUnix(k[0].GetInt64()),
                         Open = decimal.Parse(k[1].GetString(), CultureInfo.InvariantCulture),
                         High = decimal.Parse(k[2].GetString(), CultureInfo.InvariantCulture),
-                        Low = decimal.Parse(k[3].GetString()),
+                        Low = decimal.Parse(k[3].GetString(), CultureInfo.InvariantCulture),
                         Close = decimal.Parse(k[4].GetString(), CultureInfo.InvariantCulture),
-                        Volume = decimal.Parse(k[5].GetString())
-                    };
+                        Volume = decimal.Parse(k[5].GetString(), CultureInfo.InvariantCulture)
 
+                    };
                     quotes.Add(q);
                 }
 
                 // Skender kütüphanesi kronolojik sıralama ister; Binance zaten eskiden yeniye döner.
                 // Yine de garanti için:
-                quotes.Sort((a, b) => a.Date.CompareTo(b.Date));
-                
+               // quotes.Sort((a, b) => a.Date.CompareTo(b.Date));
+             
                 return quotes;
 
             }

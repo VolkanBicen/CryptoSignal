@@ -18,7 +18,7 @@ using var host = Host.CreateDefaultBuilder(args)
     {
         services.AddHttpClient<IMarketDataProvider, BinanceProvider>();
         services.AddSingleton<ISignal, Signal>();
-        services.AddSingleton<IStrategy, Strategy>();
+        services.AddSingleton<IStrategy, testStrategy>();
     })
     .Build();
 
@@ -26,6 +26,7 @@ using var host = Host.CreateDefaultBuilder(args)
 var logger = host.Services.GetRequiredService<ILogger<Program>>();
 var dataProvider = host.Services.GetRequiredService<IMarketDataProvider>();
 var signal = host.Services.GetRequiredService<ISignal>();
+var strategy = host.Services.GetRequiredService<IStrategy>();
 
 logger.LogInformation("Uygulama başladı");
 
@@ -35,14 +36,15 @@ try
     decimal coin = 0m;
     var request = new KlineRequest
     {
-        Symbol = "BTCUSDT",
-        Interval = "15d",
+        Symbol = "ETHUSDT",
+        Interval = "4h",
         Limit = 1000,
     };
     // Binance veri çek 
     List<Quote> quotes = await dataProvider.GetKlinesAsync(request);
+    strategy.Basic(quotes, cash, coin);
 
-    await signal.SignalAsync(cash, coin, quotes);
+    //await signal.SignalAsync(cash, coin, quotes);
 
 }
 catch (Exception ex)

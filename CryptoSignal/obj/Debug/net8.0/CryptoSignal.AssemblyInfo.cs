@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CryptoSignal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f523612bc8bef9ff45adcf86ac03a5ef57da7fab")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1dad47475213c1a0098f4e44d14998cc0f8ada39")]
 [assembly: System.Reflection.AssemblyProductAttribute("CryptoSignal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CryptoSignal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

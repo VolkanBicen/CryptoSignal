@@ -1,0 +1,104 @@
+1. Trendi Yönünü Belirle 	- Price Trends 	
+2. Trend Yönünü Teyit    	- Moving Averages --- Kısa ve uzun vadeli ortalamaları kıyaslayarak trendin devam edip etmediğini anlarsın
+3. Aşırı Alım-Satım Noktası	- Oscillators --- almak için çok mu geç, satmak için erken mi?
+4. Hareket Gücünün Teyidi	- Volume-based Indicators --- Fiyat yükseliyor ama hacim düşükse sinyal zayıftır.
+5. Al - Sat Sinyani 		- Price Channels --- “Bu seviyeyi kırarsa alırım” veya “buraya gelirse satarım”
+6. Trend Dönüşünü Al 		- Stop and Reverse --- “pozisyonu kapat” veya “yeni pozisyon aç” kararı
+
+Price Trends + Moving Averages → Genel yönü belirle (trend yukarı mı, aşağı mı?).
+Oscillators → Momentum kontrolü yap (aşırı alım/satım bölgeleri).
+Volume-based → Hareketin gücünü doğrula (hacim destekli mi?).
+Price Channels → Destek/direnç bölgelerini göz önünde bulundur.
+SAR + Candlesticks → Trend dönüş noktalarını teyit et.
+Price Characteristics → Volatilite ve risk durumunu değerlendir.
+Signal → Al/Sat kararı ver.
+
+
+Ağırlıklı puanlama (scoring)
+Trend = +2 puan
+Momentum = +1 puan
+Hacim = +1 puan
+Destek/direnç = +2 puan
+Tersine dönüş = +2 puan
+Risk ölçümü uygun = +2 puan
+👉 Toplam ≥ 7 ise AL, ≤ -7 ise SAT, arada ise BEKLE.
+→ Böylece tek bir şart yüzünden fırsatı kaçırmazsın.
+
+Olasılık / güven seviyesi
+Her sinyal “güven yüzdesi” üretir. (ör. Trend %80 AL, RSI %60 AL, hacim %30 AL).
+Ağırlıklı ortalama alırsın → %65 üstü ise AL, %35 altı ise SAT, arası BEKLE.
+→ Bu daha esnek, makine öğrenmesi mantığına yaklaşır.
+
+Filtreleme yerine teyit zinciri
+Önce trend ana yönü belirler (filtredir).
+Momentum sadece “trend yönünde işlem açmaya izin verir”.
+Hacim teyit için bakılır, ama hacim yoksa pozisyon boyutu küçülür, direkt iptal edilmez.
+→ Bu da daha yumuşak bir yaklaşım.
+
+
+Gerçek Hayatta Daha Esnek Olmak İçin
+
+Ağırlıklandırma Kullan
+Trend uyumlu + RSI uygun ama hacim düşükse = sinyal gücü %70.
+Tüm kriterler uygunsa = sinyal gücü %100.
+
+Filtreleme Yap
+Yanlış sinyalleri azaltmak için tek başına sinyalden ziyade minimum 2 teyit kuralı koy.
+Örn: Trend + Momentum tamam → hacim eksik → yine de küçük pozisyon açabilirsin.
+
+Dinamik Kurallar
+Volatilite yüksekken (örn. ETH merge döneminde) daha kısa vadeli indikatörler kullan.
+Yatay piyasada trend indikatörleri yerine osilatörlere daha çok güven.
+
+Sinyali Olasılık Gibi Gör
+“%80 ihtimalle bu noktadan yukarı gider” demek, “kesin gider” demekten daha gerçekçi.
+
+
+3. HTFTrendFilter / SessionFilter
+
+Bunlar stratejiye ek “filtreler”.
+
+HTFTrendFilter:
+“Higher Timeframe Trend Filter” demek.
+Örneğin: sen 15 dakikalık grafikte alım yapacaksın ama 1 saatlik grafikte trend aşağı → filtre “izin verme” der.
+
+SessionFilter:
+İşlemi sadece belirli saatlerde aç.
+Örn: “Londra seansı (10:00–18:00)” açıkken işlem yap, Asya seansında yapma.
+Bu, stratejinin daha stabil çalışmasına yardımcı olur.
+
+4. Slipaj (Slippage)
+
+Emir verdiğinde fiyat genellikle tam oradan dolmaz; piyasa kayar.
+
+Teoride: 100 USDT’den almak istiyorsun.
+
+Gerçekte: emir dolana kadar 100.2 USDT’ye kayabilir.
+Bu farka slipaj denir.
+
+Nasıl simüle edilir?
+Backtestte emir fiyatına ekstra +/– yüzdelik ekle.
+Örn: gerçek_fiyat = sinyal_fiyat × (1 ± 0.05%).
+
+5. Walk-Forward / Train-Test Ayrımı
+
+En kritik konu: overfitting (ezber) yapmamak.
+
+Train (Eğitim seti): Strateji parametrelerini (ör. SMA 50/200 mi daha iyi yoksa SMA 20/100 mü) bu dönemde belirlersin.
+
+Test (Doğrulama seti): O parametrelerle başka dönemi denersin. Eğer orada da çalışıyorsa → genelleme gücü vardır.
+
+Walk-forward (yürüyerek ileri):
+
+2018–2019 → parametre öğren
+
+2020 → test et
+
+Sonra kaydır:
+
+2019–2020 → öğren
+
+2021 → test et
+…
+
+Böylece farklı dönemlerde tekrar tekrar denemiş olursun. Stratejinin sadece geçmişteki tek bir döneme uymadığını görmüş olursun.
